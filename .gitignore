@@ -1,0 +1,15 @@
+/.tools/
+/dist/
+/BepInEx/
+/StackEpoch_Data/
+/data/
+/bin/
+/obj/
+/.vs/
+.env
+.env.*
+*.exe
+*.dll
+*.log
+*.zip
+*.bak
